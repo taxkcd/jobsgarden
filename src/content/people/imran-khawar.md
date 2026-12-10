@@ -31,7 +31,7 @@ Imran Khawar is Chief Technology Officer at Funavry Technologies, a company that
 
 ## Companies
 
-- [Funavry Technologies](companies/funavry)
+- Funavry Technologies
 
 ## Sources
 

@@ -42,6 +42,6 @@ generator: "job-garden: managed"
 
 ## Companies
 
-- [Apricot](companies/apricot)
+- Apricot
 
 *Source: their own pages, GitHub and public search results*

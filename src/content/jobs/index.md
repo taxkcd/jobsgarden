@@ -19,6 +19,8 @@ One page per role, by the week it was found; newest first.
 - [Senior - AI Engineer — NorthBay Solutions](jobs/018-northbay-solutions-senior-ai-engineer)
 - [AI Engineer — QUEST](jobs/024-quest-ai-engineer)
 - [Apply as a Developer — Sakb.tech](jobs/020-sakb-tech-apply-as-a-developer)
+- [Senior Full Stack Engineer, People Products — Thumbtack](jobs/026-thumbtack-senior-full-stack-engineer-people-products)
+- [Software Engineer — Turing](jobs/025-turing-software-engineer)
 
 ## 2026-W44
 

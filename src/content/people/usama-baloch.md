@@ -59,7 +59,7 @@ Usama Baloch is a Project Manager with a professional focus on Android, Android 
 
 ## Companies
 
-- [Funprime Technology](companies/funprime)
+- Funprime Technology
 
 ## Sources
 

@@ -38,7 +38,7 @@ generator: "job-garden: managed"
 
 ## Companies
 
-- [Bush & Bush Law Group](companies/bush-and-bush-law)
+- Bush & Bush Law Group
 
 ## Sources
 

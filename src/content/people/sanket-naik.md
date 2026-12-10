@@ -50,7 +50,7 @@ I'm Sanket, Senior Frontend developer from India, living in Bangalore. I love Ja
 
 ## Companies
 
-- [AWS Deel](companies/aws-deel)
+- AWS Deel
 
 ## Sources
 

@@ -1,6 +1,6 @@
 ---
 title: "Days"
-date: 2026-11-08
+date: 2026-12-10
 tags:
   - day
 generator: "job-garden: managed"
@@ -10,7 +10,9 @@ generator: "job-garden: managed"
 
 What was processed each day: the people and the companies; newest first.
 
-- [9 Nov 2026](days/2026-11-09) — 0 people, 1 company
+- [10 Dec 2026](days/2026-12-10) — 5 new, 8 previously researched
+- [30 Nov 2026](days/2026-11-30) — 9 new, 0 previously researched
+- [9 Nov 2026](days/2026-11-09) — 1 person, 2 companies
 - [4 Nov 2026](days/2026-11-04) — 0 people, 5 companies
 - [2 Nov 2026](days/2026-11-02) — 1 person, 3 companies
 - [1 Nov 2026](days/2026-11-01) — 1 person, 1 company
