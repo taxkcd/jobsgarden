@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-date: 2026-11-08
+date: 2026-12-11
 tags:
   - job-outreach
 generator: "job-garden: managed"
@@ -14,11 +14,13 @@ One page per role, by the week it was found; newest first.
 
 - [AI/ML Engineer — Cloud Enterprise Business Solutions Cebs](jobs/021-cloud-enterprise-busines-ai-ml-engineer)
 - [Backend Engineer — Cluster Tech](jobs/022-cluster-tech-backend-engineer)
+- [Product Engineer — Cologne, Germany](jobs/027-cologne-germany-product-engineer)
 - [Developer — DevGate](jobs/023-devgate-developer)
 - [AI engineer (LLMs, agents, RAG) — Kokatta](jobs/019-kokatta-ai-engineer-llms-agents-rag)
 - [Senior - AI Engineer — NorthBay Solutions](jobs/018-northbay-solutions-senior-ai-engineer)
 - [AI Engineer — QUEST](jobs/024-quest-ai-engineer)
 - [Apply as a Developer — Sakb.tech](jobs/020-sakb-tech-apply-as-a-developer)
+- [Python Developer — Technofies](jobs/028-technofies-python-developer)
 - [Senior Full Stack Engineer, People Products — Thumbtack](jobs/026-thumbtack-senior-full-stack-engineer-people-products)
 - [Software Engineer — Turing](jobs/025-turing-software-engineer)
 

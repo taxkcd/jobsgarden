@@ -1,6 +1,6 @@
 ---
 title: "Companies"
-date: 2026-12-10
+date: 2026-12-11
 tags:
   - company
 generator: "job-garden: managed"
@@ -15,6 +15,7 @@ Every company researched for outreach: what it builds, its people, how it engine
 - [CattleOS](companies/cattleos)
 - [Cloud Enterprise Business Solutions Cebs](companies/cloud-enterprise-business-solutions-cebs)
 - [Cluster Tech](companies/cluster-tech)
+- [Cologne, Germany](companies/cologne-germany)
 - [Copperlane](companies/copperlane)
 - [Datum Labs](companies/datum)
 - [DevGate](companies/devgate)
@@ -23,6 +24,7 @@ Every company researched for outreach: what it builds, its people, how it engine
 - [FAH Consul-Tech](companies/fah-consul-tech)
 - [Fully](companies/fully)
 - [G2i Inc.](companies/g2i)
+- [Keythorn](companies/keythorn)
 - [Kita](companies/kita)
 - [Klarify](companies/klarify)
 - [Kokatta](companies/kokatta)
@@ -30,6 +32,7 @@ Every company researched for outreach: what it builds, its people, how it engine
 - [Leeroo](companies/leeroo)
 - [LegalOS](companies/legalos)
 - [Levocred](companies/levocred)
+- [Maven](companies/maven)
 - [Metal](companies/metal)
 - [MSPilot](companies/mspilot)
 - [Multisyn Tech](companies/multisyn-tech)
@@ -38,10 +41,14 @@ Every company researched for outreach: what it builds, its people, how it engine
 - [QUEST](companies/quest)
 - [Rebolt](companies/rebolt)
 - [Remote Raven](companies/remote-raven)
+- [Rex](companies/rex)
 - [Ritual](companies/ritual)
 - [Sakb.tech](companies/sakb-tech)
 - [Springshare](companies/springshare)
+- [Squid](companies/squid)
+- [Technofies](companies/technofies)
 - [Thumbtack](companies/thumbtack)
+- [Topcalls](companies/topcalls)
 - [Turing](companies/turing)
 - [Volga Partners](companies/volga-partners)
 - [Xenoverta](companies/xenoverta)
