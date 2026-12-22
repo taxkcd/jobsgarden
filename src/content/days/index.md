@@ -1,6 +1,6 @@
 ---
 title: "Days"
-date: 2026-12-14
+date: 2026-12-22
 tags:
   - day
 generator: "job-garden: managed"
@@ -10,6 +10,9 @@ generator: "job-garden: managed"
 
 What was processed each day: the people and the companies; newest first.
 
+- [22 Dec 2026](days/2026-12-22) — 15 new, 21 previously researched
+- [16 Dec 2026](days/2026-12-16) — 10 new, 5 previously researched
+- [15 Dec 2026](days/2026-12-15) — 10 new, 0 previously researched
 - [14 Dec 2026](days/2026-12-14) — 6 new, 0 previously researched
 - [12 Dec 2026](days/2026-12-12) — 1 new, 0 previously researched
 - [11 Dec 2026](days/2026-12-11) — 5 new, 0 previously researched

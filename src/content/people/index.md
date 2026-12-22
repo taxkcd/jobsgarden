@@ -1,6 +1,6 @@
 ---
 title: "People"
-date: 2026-12-14
+date: 2026-12-22
 tags:
   - person
 generator: "job-garden: managed"
@@ -10,58 +10,127 @@ generator: "job-garden: managed"
 
 Recruiters and hiring contacts: what they publish about themselves and what they recruit for.
 
+- [Aahil Valliani](people/aahil-valliani) — Founder
+- [Aarav Bajaj](people/aarav-bajaj) — Founder & CTO
+- [Aden Clemente](people/aden-clemente) — Founder and CTO
+- [Adina Goerres](people/adina-goerres) — Founder and CEO
+- [Alex Odin](people/alex-odin) — Founder and CTO
 - [Alexander "Bergie" Bergholm](people/alexander-bergie-bergholm) — Founder & CTO
 - [Alireza Mohammadshahi](people/alireza-mohammadshahi) — Co-founder & Chief Scientist
+- [Amir Zahoor](people/amir-zahoor) — CTO
+- [Andrew Budker](people/andrew-budker) — Founder & CTO
 - [Aneesh Kethini](people/aneesh-kethini) — Founder & CEO
+- [Antoine Dewez](people/antoine-dewez) — Co-founder and CPO
+- [Anton Otaner](people/anton-otaner) — Co-founder & CEO
+- [Asad Kamal](people/asad-kamal) — Founder and CEO
 - [Athan Zhang](people/athan-zhang) — Co-founder & CEO
+- [Aubteen Pour-Biazar](people/aubteen-pour-biazar) — Founder and CEO
 - [Brandon Boehme](people/brandon-boehme) — Co-founder
 - [Brianna Lin](people/brianna-lin) — Co-founder & COO
 - [Carmel Limcaoco](people/carmel-limcaoco) — Founder & CEO
 - [Casey Tewey](people/casey-tewey) — Co-founder & CEO
+- [Catherine Zhao](people/catherine-zhao) — Co-founder
 - [Celia Manzano](people/celia-manzano) — Co-founder
 - [Charles J. Bush](people/charles-j-bush) — Founder and Shareholder at Bush & Bush Law Group
 - [Claire Jutabha](people/claire-jutabha) — Co-founder & CTO
 - [Conor Jones](people/conor-jones) — Co-founder & CEO
 - [Daniyar Abykhanov](people/daniyar-abykhanov) — Founding engineer
+- [Danyal Memon](people/danyal-memon) — CEO
+- [David Day](people/david-day) — Co-founder & CTO
+- [David Hu](people/david-hu) — Co-founder & CTO
+- [David Lee](people/david-lee) — Founder
 - [David Newell](people/david-newell) — Co-founder & CTO
+- [David Shijoon Bae](people/david-shijoon-bae) — Founder/CEO
+- [Dhanya Shah](people/dhanya-shah) — Co-founder
+- [Dmitry Karpov](people/dmitry-karpov) — Founder and CEO
+- [Dudu Lasry](people/dudu-lasry) — Co-founder and CTO
 - [Dylan Goss](people/dylan-goss) — CTO
 - [Ethan Shea](people/ethan-shea) — Co-founder & CTO
 - [Faaiz Jamali](people/faaiz-jamali) — Founder & CEO
+- [Faiyam Rahman](people/faiyam-rahman) — Co-founder & CEO
 - [George Kolokotronis](people/george-kolokotronis) — Co-founder & CTO
+- [Greg Csegzi](people/greg-csegzi) — Co-founder and CTO
+- [Hareem Fatima](people/hareem-fatima) — CLO
 - [Harpreet Dhaliwal](people/harpreet-dhaliwal) — Founder & CEO
 - [Harshan Jeyakumar](people/harshan-jeyakumar) — Head of Capital Markets
 - [Hashim Farooq](people/hashim-farooq) — Co-founder & CTO
+- [Hassan Khalid](people/hassan-khalid) — Founder & CEO
 - [Imran Khawar](people/imran-khawar)
 - [James Jiang](people/james-jiang) — Co-founder, Customer Success & Account Management
 - [Janik Sauerbier](people/janik-sauerbier) — Managing director (co-founder)
+- [Jason Guo](people/jason-guo) — Founder
 - [Javier Sanchez](people/javier-sanchez) — Co-founder
 - [Josh Le](people/josh-le) — Founder & CTO
+- [Joshua Tang](people/joshua-tang) — Founder
+- [Kevan Dodhia](people/kevan-dodhia) — Co-founder and CTO
+- [Krishang Todi](people/krishang-todi) — Founder & CEO
 - [Lakshya Gupta](people/lakshya-gupta) — Co-founder & CTO
+- [Lalit Kundu](people/lalit-kundu) — Co-founder
 - [Lewis Blackwood](people/lewis-blackwood) — Co-founder & CTO
+- [Liv Huang](people/liv-huang) — Co-founder
+- [Luc Succès](people/luc-succ-s) — Co-founder & CTO
+- [Luis Olave](people/luis-olave) — Founder/CEO
 - [Majid Yazdani](people/majid-yazdani) — Co-founder & CEO
 - [Maryssa Barron](people/maryssa-barron) — Founder & CEO
 - [Matthew Asir](people/matthew-asir) — Co-founder & CEO
+- [Matthew Pallan](people/matthew-pallan) — Founder & CTO
+- [Max Minsker](people/max-minsker) — Founder/CEO
+- [Maximilian Hofer](people/maximilian-hofer) — Co-founder and CEO
 - [Merlin Kafka](people/merlin-kafka) — Co-founder & CEO
 - [Merna Amin](people/merna-amin)
+- [Michael Lemm](people/michael-lemm) — Founder/COO
+- [Michael Lin](people/michael-lin) — Founder/CTO
 - [Michael Wong](people/michael-wong) — Co-founder & CTO
 - [Mohit Gupta](people/mohit-gupta) — Co-founder & CEO
 - [Moody Abdul](people/moody-abdul) — Founder & CEO
 - [Mouha Mansour](people/mouha-mansour) — Founding engineer
+- [Muhammad Qasim](people/muhammad-qasim) — Co-Founder & CTO
 - [Natalie Aresta-Katz](people/natalie-aresta-katz) — Co-founder & CEO
+- [Nick Soman](people/nick-soman) — Founder & CEO
+- [Niek Hogenboom](people/niek-hogenboom) — Founder/CEO
+- [Nikola Bozhinov](people/nikola-bozhinov) — Founding Engineer
+- [Olivier Simard-Morissette](people/olivier-simard-morissette) — CTO and co-founder
 - [Onkar Borade](people/onkar-borade) — Co-founder & CEO
+- [Oscar Wilsby](people/oscar-wilsby) — Co-founder & CTO
 - [Paul Li](people/paul-li) — Co-founder, Product
 - [Pavan Balani](people/pavan-balani) — Co-founder & CEO
+- [Pavitra Bhalla](people/pavitra-bhalla) — Founder and CEO
+- [Pedro Fernández](people/pedro-fern-ndez) — Founder/CTO
 - [Philip Li](people/philip-li) — Member of Technical Staff
+- [Qalab Hassnain Agha](people/qalab-hassnain-agha) — Co-founder and CTO
+- [Quinten Wolff](people/quinten-wolff) — Founder and CTO
 - [Rachel Asir](people/rachel-asir) — Co-founder & COO
 - [Rhea Malhotra](people/rhea-malhotra) — Founder & CTO
+- [Runbo Li](people/runbo-li) — Co-founder & CEO
+- [Ryan Hu](people/ryan-hu) — Founder
+- [Ryan Xue](people/ryan-xue) — Founder/CEO
 - [Saad Ahmed Bazaz](people/saad-ahmed-bazaz) — Chief Executive Officer
 - [Saksham Gupta](people/saksham-gupta) — Co-founder & CTO
 - [Sanket Naik](people/sanket-naik) — Senior Backend Engineer at Deel
+- [Sarel van Baalen](people/sarel-van-baalen) — Founder & CEO
+- [Sasha Zyuzin](people/sasha-zyuzin) — Founder & CEO
 - [Sean Bolton](people/sean-bolton) — Co-founder & CEO
+- [Sean O'Bannon](people/sean-o-bannon) — Founder/CTO
+- [Sergey Yudovskiy](people/sergey-yudovskiy) — Founder and CPO
+- [Sho Sugihara](people/sho-sugihara) — Co-founder & CEO
 - [Slaven Zivkovic](people/slaven-zivkovic) — Founder & CEO
+- [Srikar Dandamuraju](people/srikar-dandamuraju) — Co-founder and CEO
+- [Stan Girard](people/stan-girard) — Co-founder and CTO
+- [Stefan Faistenauer](people/stefan-faistenauer) — Founder and CTO
+- [Suhail Parry](people/suhail-parry) — Co-founder & CEO
 - [Sujay Srivastava](people/sujay-srivastava) — Co-founder
+- [Tejas Agarwal](people/tejas-agarwal) — CEO and founder
+- [Thomas Karatzas](people/thomas-karatzas) — CEO and co-founder
 - [Tim Gutberlet](people/tim-gutberlet) — Managing director (co-founder)
+- [Titus Ex](people/titus-ex) — CTO & Co-founder
+- [Tommy He](people/tommy-he) — Co-founder (named in the YC launch posts)
+- [Topaz Turkenitz](people/topaz-turkenitz) — Co-founder and CEO
+- [Usairem Alamgeer](people/usairem-alamgeer) — Founder and CEO
 - [Usama Baloch](people/usama-baloch) — Project Manager at FunPrime Technology
 - [Usman Gul](people/usman-gul) — Founder & CEO
+- [Vaibhav Pandey](people/vaibhav-pandey) — Co-founder & CTO
 - [Wasi Ahmed](people/wasi-ahmed) — Co-founder
+- [Wye Yew Ho](people/wye-yew-ho) — Founder/CEO
+- [Xaver Emmerling](people/xaver-emmerling) — Founder and CEO
 - [Zach M](people/zach-m) — Founding Engineer
+- [Zi Zhang](people/zi-zhang) — Founder/CTO
